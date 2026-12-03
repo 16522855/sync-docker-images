@@ -1,5 +1,5 @@
 # 工作流名称
-name: Sync-Images-to-DockerHub-Example
+name: Sync-Images-to-DockerHub-blank
 # 工作流运行时显示名称
 run-name: ${{ github.actor }} is Sync Images to DockerHub.
 # 怎样触发工作流
